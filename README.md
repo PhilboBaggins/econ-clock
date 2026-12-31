@@ -2,7 +2,7 @@
 
 Editing Econ into a photo of the clock he hates.
 
-While visiting Vancouver, Amy told us "Vancouver updates: Econ has developed an irrational hatred of the gastown steam clock".
+While visiting Vancouver, Amy told us "Econ has developed an irrational hatred of the gastown steam clock".
 So, I got a photo of the clock and edited Econ into it, so Amy could give it to him for a Christmas present alongside the [new coasters she requested](https://github.com/PhilboBaggins/amy-econ-coasters). Amy didn't ask for this. I don't know how much Econ will hate it.
 
 ## Images
